@@ -22,12 +22,73 @@
     <summary><h2 style="display: inline-block">Technologies That I Know 💻</h2></summary>
   </ul>
 </div>
-<!--tech stack icons-->
+<!--tech link icons-->
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,css,bootstrap,discord,figma,github,html,java,js,linux,nginx,mysql,postman,py,ts,vscode,django,nodejs,cs" />
-  </a>
+<a href="https://git-scm.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=git" />
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
+  <img src="https://skillicons.dev/icons?i=css" />
+</a>
+<a href="https://getbootstrap.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=bootstrap" />
+</a>
+<a href="https://discord.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=discord" />
+</a>
+<a href="https://www.figma.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=figma" />
+</a>
+<a href="https://github.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=github" />
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+  <img src="https://skillicons.dev/icons?i=html" />
+</a>
+<a href="https://www.java.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=java" />
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+  <img src="https://skillicons.dev/icons?i=js" />
+</a>
+<a href="https://www.linux.org/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=linux" />
+</a>
+<a href="https://nginx.org/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=nginx" />
+</a>
+<a href="https://www.mysql.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</a>
+<a href="https://www.postman.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=postman" />
+</a>
+<a href="https://www.python.org/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=py" />
+</a>
+<a href="https://www.typescriptlang.org/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=ts" />
+</a>
+<a href="https://code.visualstudio.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=vscode" />
+</a>
+<a href="https://www.djangoproject.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=django" />
+</a>
+<a href="https://nodejs.org/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=nodejs" />
+</a>
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=cs" />
+</a>
+<a href="https://n8n.io/" target="_blank">
+  <img src="https://cdn.simpleicons.org/n8n" height="48"/>
+</a>
+<a href="https://swagger.io/" target="_blank">
+  <img src="https://cdn.simpleicons.org/swagger" height="48"/>
+</a>
 </p>
+
 
 
 <!--

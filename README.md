@@ -8,7 +8,7 @@
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
 
 <picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
-- :computer: I am a `Python Developer` with 2 years of experience building backend solutions and automation projects.  
+- :computer: I am a `Python Developer` with 3 years of experience building backend solutions and automation projects.  
 - :robot: Developing `AI Virtual Agents` and `Bots` for practical business solutions.  
 - :globe_with_meridians: Experience building `Web Applications` with `Django` and integrating systems with `n8n` workflows.  
 - :link: Skilled in creating `APIs`, `Integrations`, and automated data pipelines.  
